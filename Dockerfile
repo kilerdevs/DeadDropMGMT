@@ -4,7 +4,7 @@
 
 # Pinned by digest (Dependabot bumps it): a re-pushed tag cannot swap the base
 # under a rebuild without a reviewed diff.
-FROM php:8.5-apache@sha256:70d80539dcacae817d9a1320518b95c86bb9568835ef3a7a024d57a4898c90e4
+FROM php:8.5-apache@sha256:482f5e761acf3dae9115046094165205ec33f6492de9d0f1fc714a634f2b2d5e
 
 # gd needs freetype/jpeg/png/webp system libs, zip needs libzip; everything
 # else (openssl, fileinfo, session, json) ships enabled in the base image
